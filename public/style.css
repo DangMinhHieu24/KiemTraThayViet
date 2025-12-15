@@ -1,0 +1,185 @@
+/* ===== RESET CSS ===== */
+/* Áp dụng cho tất cả elements */
+* {
+    margin: 0;           /* Xóa margin mặc định */
+    padding: 0;          /* Xóa padding mặc định */
+    box-sizing: border-box;  /* Width/height bao gồm padding và border */
+}
+
+/* ===== BODY STYLING ===== */
+body {
+    font-family: Arial, sans-serif;  /* Font chữ */
+    background-color: #f4f4f4;       /* Màu nền xám nhạt */
+    padding: 20px;                   /* Khoảng cách từ edge */
+}
+
+/* ===== CONTAINER CHÍNH ===== */
+.container {
+    max-width: 1200px;              /* Chiều rộng tối đa */
+    margin: 0 auto;                 /* Căn giữa trang */
+    background: white;              /* Nền trắng */
+    padding: 30px;                  /* Khoảng cách bên trong */
+    border-radius: 8px;             /* Bo góc */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);  /* Đổ bóng nhẹ */
+}
+
+/* ===== TIÊU ĐỀ H1 ===== */
+h1 {
+    text-align: center;             /* Căn giữa */
+    color: #333;                    /* Màu chữ xám đậm */
+    margin-bottom: 30px;            /* Khoảng cách phía dưới */
+}
+
+/* ===== TIÊU ĐỀ H2 ===== */
+h2 {
+    color: #555;                    /* Màu chữ xám */
+    margin-bottom: 20px;            /* Khoảng cách phía dưới */
+}
+
+/* ===== PHẦN FORM ===== */
+.form-section {
+    margin-bottom: 40px;            /* Khoảng cách với phần dưới */
+    padding: 20px;                  /* Khoảng cách bên trong */
+    background: #f9f9f9;            /* Nền xám nhạt */
+    border-radius: 5px;             /* Bo góc */
+}
+
+/* ===== NHÓM INPUT (Label + Input) ===== */
+.form-group {
+    margin-bottom: 15px;            /* Khoảng cách giữa các input */
+}
+
+/* Label của input */
+.form-group label {
+    display: block;                 /* Hiển thị trên 1 dòng riêng */
+    margin-bottom: 5px;             /* Khoảng cách với input */
+    color: #555;                    /* Màu chữ */
+    font-weight: bold;              /* Chữ đậm */
+}
+
+/* Input field */
+.form-group input {
+    width: 100%;                    /* Chiều rộng 100% */
+    padding: 10px;                  /* Khoảng cách bên trong */
+    border: 1px solid #ddd;         /* Viền xám nhạt */
+    border-radius: 4px;             /* Bo góc */
+    font-size: 14px;                /* Cỡ chữ */
+}
+
+/* ===== NHÓM NÚT (Submit + Cancel) ===== */
+.form-buttons {
+    display: flex;                  /* Flexbox: xếp nút ngang hàng */
+    gap: 10px;                      /* Khoảng cách giữa các nút */
+}
+
+/* ===== STYLING CHUNG CHO TẤT CẢ NÚT ===== */
+button {
+    padding: 10px 20px;             /* Khoảng cách bên trong */
+    border: none;                   /* Không viền */
+    border-radius: 4px;             /* Bo góc */
+    cursor: pointer;                /* Con trỏ chuột dạng tay */
+    font-size: 14px;                /* Cỡ chữ */
+}
+
+/* ===== NÚT SUBMIT (Thêm/Cập nhật) ===== */
+#submit-btn {
+    background: #4CAF50;            /* Màu xanh lá */
+    color: white;                   /* Chữ trắng */
+}
+
+/* Hover effect: Đổi màu khi di chuột qua */
+#submit-btn:hover {
+    background: #45a049;            /* Xanh đậm hơn */
+}
+
+/* ===== NÚT CANCEL (Hủy) ===== */
+#cancel-btn {
+    background: #999;               /* Màu xám */
+    color: white;                   /* Chữ trắng */
+}
+
+/* Hover effect */
+#cancel-btn:hover {
+    background: #888;               /* Xám đậm hơn */
+}
+
+/* ===== THÔNG BÁO (Success/Error) ===== */
+#message {
+    padding: 10px;                  /* Khoảng cách bên trong */
+    margin-bottom: 15px;            /* Khoảng cách phía dưới */
+    border-radius: 4px;             /* Bo góc */
+    display: none;                  /* Ẩn mặc định */
+}
+
+/* Thông báo thành công (màu xanh) */
+#message.success {
+    background: #d4edda;            /* Nền xanh nhạt */
+    color: #155724;                 /* Chữ xanh đậm */
+    border: 1px solid #c3e6cb;      /* Viền xanh */
+    display: block;                 /* Hiển thị */
+}
+
+/* Thông báo lỗi (màu đỏ) */
+#message.error {
+    background: #f8d7da;            /* Nền đỏ nhạt */
+    color: #721c24;                 /* Chữ đỏ đậm */
+    border: 1px solid #f5c6cb;      /* Viền đỏ */
+    display: block;                 /* Hiển thị */
+}
+
+/* ===== BẢNG DANH SÁCH SINH VIÊN ===== */
+table {
+    width: 100%;                    /* Chiều rộng 100% */
+    border-collapse: collapse;      /* Gộp viền các ô */
+    margin-top: 20px;               /* Khoảng cách phía trên */
+}
+
+/* Styling cho ô header (th) và ô dữ liệu (td) */
+th, td {
+    padding: 12px;                  /* Khoảng cách bên trong ô */
+    text-align: left;               /* Căn trái */
+    border-bottom: 1px solid #ddd;  /* Viền dưới */
+}
+
+/* Header của bảng */
+th {
+    background: #4CAF50;            /* Nền xanh lá */
+    color: white;                   /* Chữ trắng */
+}
+
+/* Hover effect cho row: Đổi màu khi di chuột qua */
+tr:hover {
+    background: #f5f5f5;            /* Nền xám nhạt */
+}
+
+/* ===== NÚT THAO TÁC (Sửa/Xóa) TRONG BẢNG ===== */
+.action-btn {
+    padding: 5px 10px;              /* Khoảng cách bên trong (nhỏ hơn nút form) */
+    margin-right: 5px;              /* Khoảng cách giữa các nút */
+    border: none;                   /* Không viền */
+    border-radius: 3px;             /* Bo góc */
+    cursor: pointer;                /* Con trỏ chuột dạng tay */
+    font-size: 12px;                /* Cỡ chữ nhỏ */
+}
+
+/* ===== NÚT SỬA (Edit) ===== */
+.edit-btn {
+    background: #2196F3;            /* Màu xanh dương */
+    color: white;                   /* Chữ trắng */
+}
+
+/* Hover effect */
+.edit-btn:hover {
+    background: #0b7dda;            /* Xanh đậm hơn */
+}
+
+/* ===== NÚT XÓA (Delete) ===== */
+.delete-btn {
+    background: #f44336;            /* Màu đỏ */
+    color: white;                   /* Chữ trắng */
+}
+
+/* Hover effect */
+.delete-btn:hover {
+    background: #da190b;            /* Đỏ đậm hơn */
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <!-- Khai báo encoding UTF-8 để hiển thị tiếng Việt -->
+    <meta charset="UTF-8">
+    
+    <!-- Responsive: Tự động scale trên mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Tiêu đề trang web (hiển thị trên tab browser) -->
+    <title>Quản lý Sinh viên</title>
+    
+    <!-- Link đến file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Container chính chứa toàn bộ nội dung -->
+    <div class="container">
+        <!-- Tiêu đề trang -->
+        <h1>Hệ thống Quản lý Sinh viên</h1>
+        
+        <!-- ===== PHẦN 1: FORM THÊM/SỬA SINH VIÊN ===== -->
+        <div class="form-section">
+            <!-- Tiêu đề form (thay đổi khi edit) -->
+            <h2 id="form-title">Thêm sinh viên mới</h2>
+            
+            <form id="student-form">
+                <!-- Hidden input: Lưu ID sinh viên khi edit (không hiển thị) -->
+                <input type="hidden" id="student-id">
+                
+                <!-- Input Họ tên -->
+                <div class="form-group">
+                    <label>Họ tên:</label>
+                    <input type="text" id="name" required>
+                    <!-- required: Bắt buộc phải nhập -->
+                </div>
+                
+                <!-- Input Email -->
+                <div class="form-group">
+                    <label>Email:</label>
+                    <input type="email" id="email" required>
+                    <!-- type="email": Tự động validate format email -->
+                </div>
+                
+                <!-- Input Tuổi -->
+                <div class="form-group">
+                    <label>Tuổi:</label>
+                    <input type="number" id="age" min="16" max="100" required>
+                    <!-- type="number": Chỉ cho nhập số -->
+                    <!-- min="16" max="100": Giới hạn giá trị -->
+                </div>
+                
+                <!-- Input Ngành học -->
+                <div class="form-group">
+                    <label>Ngành học:</label>
+                    <input type="text" id="major" required>
+                </div>
+                
+                <!-- Các nút Submit và Cancel -->
+                <div class="form-buttons">
+                    <!-- Nút Submit (Thêm/Cập nhật) -->
+                    <button type="submit" id="submit-btn">Thêm sinh viên</button>
+                    
+                    <!-- Nút Cancel (ẩn mặc định, hiện khi edit) -->
+                    <button type="button" id="cancel-btn" style="display:none;">Hủy</button>
+                    <!-- type="button": Không submit form -->
+                </div>
+            </form>
+        </div>
+
+        <!-- ===== PHẦN 2: DANH SÁCH SINH VIÊN ===== -->
+        <div class="list-section">
+            <h2>Danh sách sinh viên</h2>
+            
+            <!-- Div hiển thị thông báo (success/error) -->
+            <div id="message"></div>
+            
+            <!-- Bảng hiển thị danh sách sinh viên -->
+            <table id="students-table">
+                <!-- Header của bảng -->
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Họ tên</th>
+                        <th>Email</th>
+                        <th>Tuổi</th>
+                        <th>Ngành học</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+                
+                <!-- Body của bảng (được fill bởi JavaScript) -->
+                <tbody id="students-body">
+                    <!-- Các row sinh viên sẽ được thêm vào đây bởi displayStudents() -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Link đến file JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
